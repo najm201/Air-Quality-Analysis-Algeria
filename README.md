@@ -116,7 +116,7 @@ The Power BI dashboard was completed and validated, providing interactive visual
 - Microsoft Power BI
 
 
-## Repository Structure.
+## Repository Structure
 
 Air-Quality-Analysis-Algeria/
 │
