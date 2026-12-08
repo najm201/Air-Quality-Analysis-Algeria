@@ -118,10 +118,7 @@ The Power BI dashboard was completed and validated, providing interactive visual
 
 
 
-## Repository Structure
-
-```text
-Air-Quality-Analysis-Algeria/
+idasm-final-air-quality-hani-hamlaoui/
 │
 ├── README.md
 ├── environment_air_quality (1).csv
@@ -129,8 +126,9 @@ Air-Quality-Analysis-Algeria/
 ├── Air_Quality_Dashboard_Data.xlsx
 ├── Copy_of_IDASM_Final_Project_Air_Quality.ipynb
 ├── 2Air_Quality_Analysis_Dashboard.pbix
-└── AIR QUALITY ANALYSIS AND PM2.5 PREDICTION IN ALGERIA.pdf
-```
+└── report/
+    ├── README.md
+    └── Final_Report_Hani_Hamlaoui.pdf
 
 
 ## Project Deliverables
