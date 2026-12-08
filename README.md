@@ -116,6 +116,7 @@ The Power BI dashboard was completed and validated, providing interactive visual
 - Microsoft Power BI
 
 
+
 ## Repository Structure
 
 ```text
@@ -128,7 +129,6 @@ Air-Quality-Analysis-Algeria/
 ├── Copy_of_IDASM_Final_Project_Air_Quality.ipynb
 ├── 2Air_Quality_Analysis_Dashboard.pbix
 └── AIR QUALITY ANALYSIS AND PM2.5 PREDICTION IN ALGERIA.pdf
-```
 
 
 ## Project Deliverables
