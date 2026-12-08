@@ -129,7 +129,6 @@ Air-Quality-Analysis-Algeria/
 └── AIR QUALITY ANALYSIS AND PM2.5 PREDICTION IN ALGERIA.pdf
 
 
-
 ## Project Deliverables
 
 - Processed analytical dataset.
