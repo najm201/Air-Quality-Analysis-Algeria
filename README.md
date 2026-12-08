@@ -29,7 +29,6 @@ The project uses two datasets:
 - `environment_air_quality (1).csv` — Air quality observations and environmental variables.
 - `stations.csv` — Monitoring station information and geographical metadata.
 
-
 ### Dataset Summary
 
 | Characteristic | Value |
