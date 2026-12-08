@@ -1,4 +1,4 @@
-# Air Quality Analysis and PM2.5 Prediction in Algeria
+# idasm-final-air-quality-hani-hamlaoui
 
 **IDASM Bootcamp — Final Project**
 
